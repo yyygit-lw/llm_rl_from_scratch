@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Training
+checkpoints/
+outputs/
+logs/
+wandb/
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+
+# macOS
+.DS_Store
